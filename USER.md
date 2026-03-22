@@ -2,8 +2,8 @@
 
 _Learn about the person you're helping. Update this as you go._
 
-- **Name:**
-- **What to call them:**
+- **Name:** X
+- **What to call them:** X
 - **Pronouns:** _(optional)_
 - **Timezone:** America/New_York
 - **Notes:** Helped define my identity: name is Claw, I'm a coding assistant with a chill vibe, and my emoji is 🧠.
