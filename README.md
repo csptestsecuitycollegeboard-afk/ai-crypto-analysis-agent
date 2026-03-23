@@ -31,3 +31,4 @@ This workspace may later support a real-time trading system, but only after:
 - Roblox code has been moved into `archive/roblox/` as legacy reference material
 - crypto analysis is now the primary direction
 - do not enable or implement live trading as an active feature yet
+# ai-crypto-analysis-agent
